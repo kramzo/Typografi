@@ -1,0 +1,66 @@
+* {
+}
+
+.atkinson-hyperlegible-regular {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.atkinson-hyperlegible-bold {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+
+body {
+        display: block;
+        width: 100%;
+        height: 100%;
+    background-color: #f5ffbe;
+    font-family: 'Atkinson Hyperlegible', sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+    background-color: aliceblue;
+    padding: 1rem;
+}
+
+.nav-container {
+    display: inline;
+}
+
+
+article {
+    display: flex;
+    flex-direction: column;
+}
+
+.web-dev-info, .web-dev-exam, .web-dev-studies {
+    padding: 1rem;
+    margin: 2rem;
+}
+
+.web-dev-info h1{
+    padding: 0;
+    margin: 0;
+    position: absolute;
+}
+
+.web-dev-info {
+    position: relative;
+    border: 1px solid #000;
+}
+
+.web-dev-studies {
+    border: 1px solid #000;
+}
+
+.web-dev-exam {
+    border: 1px solid #000;
+}
