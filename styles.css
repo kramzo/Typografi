@@ -29,16 +29,21 @@ header {
   justify-content: center;
     background-color: aliceblue;
     padding: 1rem;
+    background-image: url(images/header-bild.png);
 }
 
 .nav-container {
     display: inline;
 }
 
+.ingress {
+    font-size: 1.2rem;
+}
 
 article {
     display: flex;
     flex-direction: column;
+    max-width: 65ch;
 }
 
 .web-dev-info, .web-dev-exam, .web-dev-studies {
@@ -46,11 +51,6 @@ article {
     margin: 2rem;
 }
 
-.web-dev-info h1{
-    padding: 0;
-    margin: 0;
-    position: absolute;
-}
 
 .web-dev-info {
     position: relative;
@@ -63,4 +63,12 @@ article {
 
 .web-dev-exam {
     border: 1px solid #000;
+}
+
+.marie-citat {
+    display: flex;
+    flex-direction: column;
+    font-family: Petrona;
+    font-weight: bold;
+    
 }
