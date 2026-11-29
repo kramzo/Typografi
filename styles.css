@@ -23,13 +23,43 @@ body {
 }
 
 header {
-  padding: 1rem;
-  background-image: url(images/header-bild.png);
-  background-size: cover;
-  background-position: center;
+  padding: 1rem 1rem 3rem 1rem;
 }
 
-nav ul {
+h1 {
+  display: flex;
+  justify-self: center;
+  background-color: #fcd862;
+  padding: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+}
+
+.nav-container a {
+  display: block;
+  padding: 0.8rem;
+  border-radius: 0.2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background-color: #fcd862;
+  transition:
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.nav-container a:hover {
+  color: #ffffff;
+  background-color: #ffe693;
+}
+
+.nav-container a:active {
+  transform: translateY(3px);
+}
+
+.nav-container ul {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -38,19 +68,38 @@ nav ul {
   padding: 0;
   margin: 0;
 }
-nav a {
-  display: block;
-  padding: 0.8rem;
-  border-radius: 0.2rem;
-  font-size: 1.1rem;
-  font-weight: bold;
-  color: #000;
-  text-decoration: none;
-  background-color: rgba(255, 253, 215, 85%);
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0rem 0rem 0rem 1rem;
 }
 
-.nav-container {
-  display: inline;
+.breadcrumb li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.breadcrumb img {
+  display: block;
+  width: 1rem;
+  height: auto;
+}
+
+h2,
+h3 {
+  background-color: #ffe078;
+  padding: 1rem;
+  margin: 1.5rem 1rem 1rem;
+}
+
+article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .ingress {
@@ -61,31 +110,47 @@ article {
   display: flex;
   flex-direction: column;
   max-width: 65ch;
+  margin-inline: auto;
 }
 
-.web-dev-info,
-.web-dev-exam,
-.web-dev-studies {
-  padding: 1rem;
-  margin: 2rem;
-  background-color: #fffef7;
+.web-dev-info > img {
+  max-width: 100%;
+  height: auto;
 }
 
 .web-dev-info {
-  position: relative;
+  padding-inline: 1rem;
 }
 
-.web-dev-studies {
-  border: 1px solid #000;
-}
-
+.web-dev-studies,
 .web-dev-exam {
+  padding: 1rem;
+  margin: 0 1rem 1.5rem;
   border: 1px solid #000;
 }
 
-.marie-citat {
+.marie-citat,
+.marie-name {
   display: flex;
   flex-direction: column;
   font-family: Petrona;
   font-weight: bold;
+}
+
+.marie-name {
+  padding: 0rem 0rem 0rem 5rem;
+}
+
+footer {
+  padding: 2rem;
+  background-color: #fffab4;
+}
+
+
+
+.nav-container-bottom > nav, ol, li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-decoration: none;
 }

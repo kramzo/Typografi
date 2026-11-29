@@ -16,7 +16,7 @@
   </head>
   <body>
     <header>
-                <h1>Webbutveckling</h1>
+                <h1>WEBBUTVECKLING</h1>
 
       <div class="nav-container">
          <nav aria-label="Huvudmeny">
@@ -28,12 +28,34 @@
       </div>
     </header>
 
+<nav aria-label="Brödsmulor" class="breadcrumb">
+  <ol>
+    <li>
+      <a href="index.html">
+        <img src="images/house-solid-full.svg" alt="Startsida">
+      </a>
+      <span aria-hidden="true">/</span>
+    </li>
+    <li>
+      <a href="#">Studier</a>
+      <span aria-hidden="true">/</span>
+    </li>
+    <li>
+      <a href="#">Webbutveckling</a>
+    </li>
+  </ol>
+</nav>
+
     <main>
       <article>
         <!--INFORMATION OM WEBBUTVECKLING, ingress och text om utbildningen-->
-        <div class="web-dev-info" "">
-          <h2>Om webbutveckling</h2>
-          <p class="ingress">
+        
+                              <h2>Om webbutveckling</h2>
+                                <img src="images/CF017374.jpg" alt="Två personer jobbar med webbutveckling i kontorsmiljö">
+
+          <div class="web-dev-info">
+
+            <p class="ingress">
             Webbutveckling är en växande bransch med goda framtidsutsikter.
             Mittuniversitetets utbildning i Webbutveckling är två år lång och
             lägger grunden för en framgångsrik karriär.
@@ -75,8 +97,10 @@
           </ul>
         </div>
 
-        <div class="web-dev-future"></div>
-        <h2>Framtidsutsikter efter utbildningen</h2>
+                <h2>Framtidsutsikter efter utbildningen</h2>
+                <img src="images/CF017230.jpg" alt="Två personer i kontorsmiljö där kod visas på en TV-skärm">
+
+        <div class="web-dev-info">
 
         <p class="ingress">
           E-handeln i Sverige växer som aldrig förr och framtidstron är stark
@@ -85,28 +109,26 @@
 
         <h3>Användbarhet</h3>
         <p>
-          Framgångsrika webbplatser skapas genom att användaren sätts i centrum
-          i utvecklingsprocessen. Det är viktigt att ta hänsyn till hur
-          gränssnittet mellan användaren av en e-tjänst och tekniken som får den
-          att fungera ska utformas. Under utbildningen får du lära dig viktiga
-          delar inom webbanvändbarhet som stöd till den gedigna teknikkunskap du
-          får för att utveckla och administrera framtidens webbplatser och
-          funktionalitet. Det kommer att bli allt viktigare inom
-          webbutvecklingen att kunna ta hänsyn till flera olika accesstekniker
-          genom både fasta och mobila bredbandsuppkopplingar. En trend är också
-          att fler kombinerar och integrerar flera olika former av teknik och
-          funktionalitet på webbplatsen. </p>
+        Framgångsrika webbplatser sätter användaren i centrum. 
+        Därför är det viktigt hur gränssnittet mellan användaren och e-tjänstens teknik utformas. 
+        Under utbildningen lär du dig webbanvändbarhet och får gedigna tekniska kunskaper för att 
+        utveckla och administrera webbplatser och deras funktioner. 
+        Det blir allt viktigare att anpassa webbplatser till olika sätt att ansluta via fasta och
+        mobila bredbandsuppkopplingar. En annan trend är att kombinera olika tekniker och funktioner på samma webbplats.</p>
           
           <h3>Tekniker och språk</h3>
-          <p>Utbildningen är skräddarsydd för att ge
-          dig alla verktyg som krävs för att arbeta med webbutveckling. Du
-          kommer att lära dig teknikerna bakom de nya trenderna med att skapa
-          webbplatser som har användargenererat innehåll, exempelvis Wikipedia.
-          Du får på kort tid kunskaper och lär dig arbeta med moderna ramverk
-          och plattformar för utveckling och användande samt
-          programmeringsspråken HTML, CSS, JavaScript, Node, PHP, C# och ASP med
-          .NET. Du får också skapa och konsumera webbtjänster samt lära dig att
-          utveckla med webbaserade innehållssystem (CMS). </p>
+          <p>Utbildningen ger dig på kort tid verktygen för att arbeta med webbutveckling.</p>
+           <p>Du lär dig att:</p>
+
+           <ul>
+            <li>Skapa webbplatser med användargenererat innehåll, som exempelvis Wikipedia.</li>
+            <li>Arbeta med moderna ramverk och plattformar samt HTML, CSS, JavaScript, Node, PHP, C# och ASP med .NET.
+</li>
+            <li>Skapa och använda webbtjänster.
+</li>
+            <li>Utveckla webbplatser med webbaserade innehållssystem (CMS).
+</li>
+           </ul></p>
           
           
           <h3>Projektarbete</h3>
@@ -125,20 +147,48 @@
           kraftigt. Behovet av duktiga webbutvecklare är därför stort. Denna
           utbildning ger dig de kunskaper som marknaden vill ha.
         </p>
+        </div>
 
         <!--Bild på Marie + citat-->
         <div class="marie-citat">
           <img src="images/marie.jpg" alt="Marie Francesca Michl" />
-          <blockquote>
-            <p>
-              Webbutveckling är den perfekta balansen mellan logik och
-              kreativitet.
-            </p>
+        <blockquote>
+  <p>
+    Webbutveckling är den perfekta balansen mellan
+    logik och kreativitet.
+  </p>
+</blockquote>
+<p class="marie-name">– Marie Francesca Michl</p>
           </blockquote>
-          <p>- Marie Francesca Michl</p>
         </div>
       
       </article>
+    
     </main>
+       <footer>
+         <div class="nav-container-bottom">
+      <h4>Webbutveckling</h4>
+
+  <div class="subscribe-card">
+   <p>Subscribe to our weekly newsletter for <br />
+      the latest news and tips.
+   </p>
+    <form class="form-email">
+    <input type="email" aria-label="Email to subscribe" placeholder="email@example.com" class="input-email" required>          <p role="alert" class="error-message">*Please enter a valid email address!</p>
+    <button type="submit" class="send-button">
+     Subscribe now
+    </button>
+    </form>
+  </div>
+   
+         <nav aria-label="Bottenmeny">
+          <ul>
+            <li><a href="#">Om oss</a></li>
+            <li><a href="#">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
   </body>
+ 
 </html>
