@@ -2,49 +2,37 @@
   box-sizing: border-box;
 }
 
-.atkinson-hyperlegible-regular {
-  font-family: "Atkinson Hyperlegible", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.atkinson-hyperlegible-bold {
-  font-family: "Atkinson Hyperlegible", sans-serif;
-  font-weight: 700;
-  font-style: normal;
-}
-
 body {
   margin: 0;
   background-color: #fffcd7;
+  color: #000;
   font-family: "Atkinson Hyperlegible", sans-serif;
   font-size: 1rem;
   line-height: 1.6;
 }
 
-header {
-  padding: 1rem 1rem 3rem 1rem;
-}
-
 h1 {
-  display: flex;
-  justify-self: center;
-  background-color: #fcd862;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
   padding: 1rem;
+  background-color: #fcd862;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  overflow-wrap: anywhere;
 }
 
 nav a {
-  text-decoration: none;
   color: #000;
+  text-decoration: none;
 }
 
 .nav-container a {
   display: block;
   padding: 0.8rem;
   border-radius: 0.2rem;
+  background-color: #fcd862;
   font-size: 1.1rem;
   font-weight: bold;
-  background-color: #fcd862;
   transition:
     color 0.2s ease,
     transform 0.1s ease;
@@ -69,12 +57,18 @@ nav a {
   margin: 0;
 }
 
+.breadcrumb {
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
 .breadcrumb ol {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   list-style: none;
-  padding: 0rem 0rem 0rem 1rem;
+  padding: 0;
 }
 
 .breadcrumb li {
@@ -96,9 +90,19 @@ h3 {
   margin: 1.5rem 1rem 1rem;
 }
 
-article img {
+/* Gemensam bredd för innehållet på mobil */
+.introduktion,
+.utbildning-fakta,
+.framtidsutsikter {
+  min-width: 0;
+  max-width: 65ch;
+  margin-inline: auto;
+}
+
+.introduktion > img,
+.framtidsutsikter > img {
   display: block;
-  max-width: 100%;
+  width: 100%;
   height: auto;
 }
 
@@ -106,20 +110,15 @@ article img {
   font-size: 1.2rem;
 }
 
-article {
-  display: flex;
-  flex-direction: column;
-  max-width: 65ch;
-  margin-inline: auto;
-}
-
-.web-dev-info > img {
-  max-width: 100%;
-  height: auto;
-}
-
 .web-dev-info {
   padding-inline: 1rem;
+}
+
+/* Underrubriker inom brödtexten */
+.web-dev-info h3 {
+  margin: 2rem 0 0.75rem;
+  padding: 0;
+  background-color: transparent;
 }
 
 .web-dev-studies,
@@ -129,32 +128,80 @@ article {
   border: 1px solid #000;
 }
 
-.marie-citat,
-.marie-name {
-  display: flex;
-  flex-direction: column;
-  font-family: Petrona;
+.utbildning-fakta h2 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+}
+
+.framtidsutsikter {
+  margin-top: 2rem;
+}
+
+/* Marie och citatet */
+.marie-citat {
+  display: grid;
+  max-width: 65rem;
+  margin: 3rem auto;
+  font-family: "Petrona", serif;
   font-weight: bold;
 }
 
-.marie-name {
-  padding: 0rem 0rem 0rem 5rem;
+.marie-citat img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-footer {
-  padding: 2rem;
-  background-color: #fffab4;
-  text-decoration: none;
+.marie-text {
+  min-width: 0;
+  padding: 1.5rem;
+  font-size: 1.25rem;
 }
 
-h4 {
+.marie-text blockquote {
   margin: 0;
 }
 
-.input-email, .send-button {
-  border: 1px solid #ad944f;
+.marie-name {
+  margin: 1rem 0 0;
+}
+
+/* Footer */
+footer {
+  padding: 2rem 1rem;
+  background-color: #fffab4;
+}
+
+.footer-titel {
+  margin: 0;
+  font-weight: bold;
+}
+
+.nav-container-bottom {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.form-email {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+
+.input-email,
+.send-button {
+  border: 1px solid #756127;
   border-radius: 0.3rem;
   padding: 0.5rem;
+  font: inherit;
+}
+
+.input-email {
+  width: 100%;
+  min-width: 0;
 }
 
 .send-button {
@@ -162,39 +209,133 @@ h4 {
   margin: 1rem 0;
   padding: 0.75rem 1.5rem;
   background-color: #fcd862;
+  color: #000;
+  cursor: pointer;
 }
 
-.nav-container-bottom {
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: column;
+.subscribe-card {
+  margin-bottom: 1rem;
 }
 
 .nav-container-bottom ul {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 1rem;
   padding: 0;
-  justify-content: center;
-}
-
-.form-email {
-  display: grid;
-  grid-template-columns: 1fr;
-}
-
-.subscribe-card {
-  margin: 0rem 0rem 1rem 0rem;
-}
-
-.nav-container-bottom li {
   list-style: none;
 }
 
 .nav-container-bottom a {
   display: block;
-  padding: 0.3rem 1rem 0.3rem 1rem;
+  padding: 0.3rem 1rem;
   border: 1px solid #ad944f;
   border-radius: 0.2rem;
   background-color: #ffe078;
+}
+
+/* Tydlig markering vid tangentbordsnavigation */
+a:focus-visible,
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #35301f;
+  outline-offset: 3px;
+}
+
+/* Datorlayout */
+@media (min-width: 64rem) {
+  .breadcrumb {
+    padding-inline: 2rem;
+  }
+
+  /* Endast introduktion och faktarutor delar kolumner */
+  .sid-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 2rem;
+    max-width: 75rem;
+    margin-inline: auto;
+    padding-inline: 2rem;
+  }
+
+  .introduktion {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  .utbildning-fakta {
+    display: grid;
+    gap: 1.5rem;
+    max-width: none;
+    margin: 0;
+    padding-top: 1.5rem;
+  }
+
+  .utbildning-fakta > div {
+    margin: 0;
+    padding: 1.5rem;
+  }
+
+  /* Resten av texten centreras under båda kolumnerna */
+  .framtidsutsikter {
+    margin-top: 3rem;
+  }
+
+  .marie-citat {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: 2rem;
+    padding-inline: 2rem;
+  }
+
+  .marie-text {
+    padding: 1rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  /* Introduktionen får samma bredd som framtidsavsnittet */
+  .sid-layout {
+    display: block;
+    max-width: 65ch;
+    margin-inline: auto;
+    padding: 0;
+  }
+
+  /* De två faktarutorna ligger bredvid varandra */
+  .utbildning-fakta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1rem;
+    margin: 1.5rem 1rem 0;
+    padding: 0;
+  }
+
+  .utbildning-fakta > div {
+    margin: 0;
+    padding: 1rem;
+  }
+
+  .utbildning-fakta h2 {
+    margin: 0 0 1rem;
+    padding: 0.75rem;
+    font-size: 1.2rem;
+  }
+}
+
+header {
+  padding: 1rem 1rem 3rem;
+
+  background-image:
+    linear-gradient(
+      rgb(255 252 215 / 20%),
+      rgb(255 252 215 / 70%)
+    ),
+    url("images/header-bild.png");
+
+  background-size: cover;
+  background-position: center;
 }
