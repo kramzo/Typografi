@@ -90,17 +90,18 @@ h3 {
   margin: 1.5rem 1rem 1rem;
 }
 
-/* Gemensam bredd för innehållet på mobil */
+/* Gemensam ytterbredd för innehållet */
 .introduktion,
 .utbildning-fakta,
-.framtidsutsikter {
+.utbildningens-innehall,
+.efter-utbildningen {
   min-width: 0;
   max-width: 65ch;
   margin-inline: auto;
 }
 
 .introduktion > img,
-.framtidsutsikter > img {
+.efter-utbildningen > img {
   display: block;
   width: 100%;
   height: auto;
@@ -111,6 +112,9 @@ h3 {
 }
 
 .web-dev-info {
+  /* Smalare textkolumn, utan att minska bildbredden. */
+  max-width: 54ch;
+  margin-inline: auto;
   padding-inline: 1rem;
 }
 
@@ -133,7 +137,8 @@ h3 {
   font-size: 1.2rem;
 }
 
-.framtidsutsikter {
+.utbildningens-innehall,
+.efter-utbildningen {
   margin-top: 2rem;
 }
 
@@ -279,7 +284,8 @@ button:focus-visible {
   }
 
   /* Resten av texten centreras under båda kolumnerna */
-  .framtidsutsikter {
+  .utbildningens-innehall,
+  .efter-utbildningen {
     margin-top: 3rem;
   }
 
